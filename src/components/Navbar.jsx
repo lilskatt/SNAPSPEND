@@ -1,12 +1,8 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { NAV, SITE } from '../content'
 
-const navLinks = [
-  { label: 'Home', to: '/' },
-  { label: 'Services', to: '/services' },
-  { label: 'Blog', to: '/blog' },
-  { label: 'Contact', to: '/contact' },
-]
+const navLinks = NAV
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
